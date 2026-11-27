@@ -1,0 +1,7 @@
+# script output dirs
+*.triage/
+koth_*/
+osint_*/
+# os cruft
+.DS_Store
+Thumbs.db
